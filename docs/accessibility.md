@@ -1,0 +1,2 @@
+# Accessibility
+The field book has semantic headings and landmarks, skip navigation, native selects and radio inputs, labelled progress indicators, buttons, keyboard-accessible recorded day cells, visible focus, responsive stacking, text values and live announcements. Disabled future cells are intentionally non-selectable. Color is supported by day numbers and explicit soil values. Mobile/assistive-technology conformance should be evaluated separately; this is not a formal certification.
