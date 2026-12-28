@@ -1,0 +1,1 @@
+Rainroot is a static MIT-licensed educational farm-season simulator using synthetic or user-supplied weather. No real agricultural forecasts or recommendations. See README.md, docs/model.md and docs/data.md.
